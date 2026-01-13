@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Condition & Loops</title>
+</head>
+<body>
+
+<h2>Conditional Statements & Loops</h2>
+
+<p id="demo"></p>
+
+<script>
+    let num = 7;
+    let text = "";
+
+    // Conditional Example
+    if (num % 2 == 0) {
+        text += "Number is Even<br>";
+    } else {
+        text += "Number is Odd<br>";
+    }
+
+    // For Loop
+    text += "For Loop: ";
+    for (let i = 1; i <= 5; i++) {
+        text += i + " ";
+    }
+
+    // While Loop
+    text += "<br>While Loop: ";
+    let w = 1;
+    while (w <= 5) {
+        text += w + " ";
+        w++;
+    }
+
+    // Do-While Loop
+    text += "<br>Do-While Loop: ";
+    let d = 1;
+    do {
+        text += d + " ";
+        d++;
+    } while (d <= 5);
+
+    document.getElementById("demo").innerHTML = text;
+</script>
+
+</body>
+</html>

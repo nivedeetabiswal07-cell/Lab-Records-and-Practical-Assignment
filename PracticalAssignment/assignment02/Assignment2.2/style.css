@@ -1,0 +1,31 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+}
+
+/* Card */
+.card {
+    width: 280px;
+    border: 2px solid #e0e31b;
+    padding: 15px;
+    margin: 20px 0;
+    background: #42e411;
+    border-radius: 6px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+/* Title */
+.card h3 {
+    margin-top: 10;
+}
+
+/* Button */
+button {
+    padding: 8px 12px;
+    margin-top: 10px;
+    border: none;
+    background: #4f2cd8;
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+}

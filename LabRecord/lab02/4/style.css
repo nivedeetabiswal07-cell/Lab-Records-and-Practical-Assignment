@@ -1,0 +1,90 @@
+/* ===== Mobile-First Base Styles ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #e5570a;
+  color: #045f0d;
+}
+
+header {
+  background-color: #08ceb7;
+  color: rgb(16, 15, 15);
+  text-align: center;
+  padding: 1rem;
+}
+
+main {
+  padding: 1rem;
+}
+
+/* Intro section */
+.intro {
+  background-color: peachpuff;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Card layout */
+.cards {
+  display: flex;
+  flex-direction: column;  /* mobile-first: stacked cards */
+  gap: 1rem;
+}
+
+.card {
+  background-color: #f9d2d2;
+  border: 2px solid #aaeae2;
+  border-radius: 10px;
+  text-align: center;
+  padding: 2rem 1rem;
+  font-size: 1.2rem;
+}
+
+/* Footer */
+footer {
+  background-color: #7663d6;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+/* ===== Responsive Breakpoints ===== */
+
+/* Tablet View (min-width: 600px) */
+@media (min-width: 600px) {
+  .cards {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .card {
+    flex: 1 1 45%;
+    max-width: 45%;
+  }
+}
+
+/* Desktop View (min-width: 900px) */
+@media (min-width: 900px) {
+  body {
+    background-color: #e3acd9;
+  }
+
+  main {
+    width: 80%;
+    margin: 0 auto;
+  }
+
+  .card {
+    flex: 1 1 30%;
+    max-width: 30%;
+    font-size: 1.4rem;
+  }
+}

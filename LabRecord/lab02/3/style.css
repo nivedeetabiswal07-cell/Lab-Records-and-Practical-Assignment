@@ -1,0 +1,39 @@
+/* ===== Universal Selector ===== */
+* {
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== ID Selector ===== */
+#special-text {
+  color: white;
+  background-color:blueviolet;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+/* ===== Class Selector ===== */
+.highlight {
+  color: rgb(78, 5, 57);
+  background-color: paleturquoise;
+  padding: 8px;
+  margin: 10px 0;
+  border-left: 4px solid green;
+}
+
+/* ===== Descendant Selector ===== */
+.box p {
+  background-color: #f5f5f5;
+  border: 2px dashed rgb(240, 11, 11);
+  padding: 10px;
+  margin: 10px;
+}
+
+/* ===== Group Selector ===== */
+h1, h2, h3 {
+  color: rgb(235, 149, 52);
+  text-align: center;
+  margin: 20px 0;
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table with Merged Cells</title>
+    <style>
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            margin: 20px auto;
+            text-align: center;
+        }
+        th, td {
+            border: 1px solid #000;
+            padding: 10px;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        caption {
+            font-size: 1.5em;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <caption>Employee Work Schedule</caption>
+        <tr>
+            <th rowspan="2">Employee Name</th>
+            <th colspan="3">Work Hours</th>
+        </tr>
+        <tr>
+            <th>Monday</th>
+            <th>Tuesday</th>
+            <th>Wednesday</th>
+        </tr>
+        <tr>
+            <td>kuldeep</td>
+            <td>9 AM - 5 PM</td>
+            <td>10 AM - 6 PM</td>
+            <td>9 AM - 5 PM</td>
+        </tr>
+        <tr>
+            <td>aditya</td>
+            <td colspan="2">10 AM - 6 PM</td>
+            <td>9 AM - 5 PM</td>
+        </tr>
+        <tr>
+            <td>om</td>
+            <td>9 AM - 5 PM</td>
+            <td>10 AM - 6 PM</td>
+            <td rowspan="2">Off</td>
+        </tr>
+        <tr>
+            <td>adarsh</td>
+            <td colspan="2">10 AM - 6 PM</td>
+        </tr>
+    </table>
+</body>
+</html>

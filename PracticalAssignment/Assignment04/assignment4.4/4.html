@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>4.4 Click Event</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Let me show you a magic !</h2>
+
+    <p id="myPara">Click here to know the magic :-D !</p>
+
+    <button id="changeBtn">Click Me</button>
+
+    <script>
+        // little beginner style arrow function
+        const updateText = () => {
+            document.getElementById("myPara").innerText = 
+                "Yay! You clicked the button and And the magic is here 😎";
+        };
+
+        document.getElementById("changeBtn").addEventListener("click", updateText);
+    </script>
+
+</body>
+</html>

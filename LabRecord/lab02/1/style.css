@@ -1,0 +1,11 @@
+/* External CSS */
+p {
+  color: pink;
+  font-size: 18px;
+  font-style: Arial, sans-serif;
+}
+
+body {
+  margin: 4;
+  padding: 2;
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>isEven Function</title>   
+</head>
+<body>
+
+    <h2>Check Even Number (Arrow Function)</h2>
+
+    <p id="result"></p>
+
+    <script>
+        // Arrow function to check if number is even
+        var isEven = (num) => {
+            return num % 2 === 0;
+        };
+
+        var number1 = 22;
+        var number2 = 17;
+
+        var outputText = 
+            "Is " + number1 + " even? → " + isEven(number1) + "<br>" +
+            "Is " + number2 + " even? → " + isEven(number2);
+
+        document.getElementById("result").innerHTML = outputText;
+    </script>
+
+</body>
+</html>

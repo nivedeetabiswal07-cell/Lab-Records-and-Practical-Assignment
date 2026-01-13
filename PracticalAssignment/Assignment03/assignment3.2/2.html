@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Remove Duplicates from Array</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #e8e8a6;
+        }
+        h2 {
+            color: #333;
+        }
+        p {
+            background-color: whitesmoke;
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Remove Duplicate Values from an Array</h2>
+
+    <p id="original"></p>
+    <p id="unique"></p>
+
+    <script>
+        // Original array with duplicates
+        let numbers = [1, 2, 3, 2, 4, 5, 1, 6, 6, 9, 8, 5];
+
+        // Display original array
+        document.getElementById("original").innerText = "Original Array: " + numbers;
+
+        // Remove duplicates using Set
+        let uniqueNumbers = [...new Set(numbers)];
+
+        // Display array without duplicates
+        document.getElementById("unique").innerText = "Array without Duplicates: " + uniqueNumbers;
+    </script>
+
+</body>
+</html>

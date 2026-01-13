@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM Manipulation</title>
+</head>
+<body>
+
+<h2>DOM Manipulation Example</h2>
+
+<p id="text1">NAME OF THE STUDENT</p>
+<p class="text2">HOBBY OF THE STUDENT</p>
+
+<button onclick="changeText()">Change Text</button>
+
+<script>
+    function changeText() {
+        document.getElementById("text1").innerHTML = "NIVEDEETA BISWAL";
+        document.querySelector(".text2").innerHTML = "SINGING";
+    }
+</script>
+
+</body>
+</html>

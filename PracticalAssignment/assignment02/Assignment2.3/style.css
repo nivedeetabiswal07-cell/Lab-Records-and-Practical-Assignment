@@ -1,0 +1,35 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+}
+
+/* Default: Mobile = 1 column */
+.container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    background: rgb(217, 236, 12);   /* Mobile background */
+}
+
+.box {
+    padding: 20px;
+    background: #e19624;
+    text-align: center;
+    border: 1px solid white;
+}
+
+/* Tablets: 2 columns */
+@media (min-width: 600px) {
+    .container {
+        grid-template-columns: 1fr 1fr;
+        background: rgb(21, 203, 33);   /* Tablet background */
+    }
+}
+
+/* Large screens: 3 columns */
+@media (min-width: 992px) {
+    .container {
+        grid-template-columns: 1fr 1fr 1fr;
+        background: rgb(226, 41, 75);   /* Large screen background */
+    }
+}

@@ -1,0 +1,39 @@
+body {
+  background-color: lightpink;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 40px;
+}
+
+h1 {
+  color: darkblue;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #333;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.animated-button {
+  background-color: blue;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.animated-button:hover {
+  transform: scale(1.1);
+  background-color: #0055cc;
+}
+
+.animated-button:active {
+  background-color: green;
+  color: black;
+  transform: scale(1.2);
+}

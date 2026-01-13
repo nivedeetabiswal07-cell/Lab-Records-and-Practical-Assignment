@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Listeners</title>
+</head>
+<body>
+
+<h2>Mouse & Keyboard Event Listener</h2>
+
+<p id="msg">Hover over this text or press any key.</p>
+
+<script>
+    const msg = document.getElementById("msg");
+
+    function hoverEffect() {
+        msg.innerHTML = "Mouse Hover Detected!";
+    }
+    function removeHover() {
+        msg.innerHTML = "Hover removed!";
+    }
+
+    msg.addEventListener("mouseover", hoverEffect);
+    msg.addEventListener("mouseout", removeHover);
+
+    document.addEventListener("keydown", (event) => {
+        msg.innerHTML = "Key pressed: " + event.key;
+    });
+</script>
+
+</body>
+</html>

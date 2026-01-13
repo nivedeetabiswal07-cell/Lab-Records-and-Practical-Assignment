@@ -1,0 +1,41 @@
+/* ===== Global Styles ===== */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-image: url('https://picsum.photos/1200/800?blur');
+  background-size: cover;
+  background-attachment: fixed;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* ===== Header ===== */
+header {
+  background-color: rgba(0, 100, 0, 0.8);
+  color: white;
+  padding: 20px;
+  border-bottom: 5px solid #004d00;
+}
+
+/* ===== Content Box ===== */
+.content-box {
+  background-color: rgba(255, 255, 255, 0.85);
+  width: 60%;
+  margin: 50px auto;            /* space around the box */
+  border: 5px solid darkgreen;  /* border around the box */
+  border-radius: 15px;          /* curved corners */
+  padding: 30px;                /* space inside the box */
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.3); /* box model enhancement */
+}
+
+.content-box h2 {
+  color: darkgreen;
+}
+
+/* ===== Footer ===== */
+footer {
+  background-color: rgba(0, 100, 0, 0.8);
+  color: white;
+  padding: 10px;
+  border-top: 5px solid #004d00;
+}

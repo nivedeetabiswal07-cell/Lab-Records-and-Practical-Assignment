@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Count Even & Odd (No $)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2>Count Even and Odd Numbers</h2>
+
+  <p id="result"></p>
+
+  <script>
+    var numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15];
+
+    function countEvenOdd(arr) {
+      var even = arr.filter(function(num) {
+        return num % 2 === 0;
+      }).length;
+
+      var odd = arr.length - even;
+      return { even: even, odd: odd };
+    }
+
+    var counts = countEvenOdd(numbers);
+
+    document.getElementById("result").textContent =
+      "Even numbers: " + counts.even +" | Odd numbers: " + counts.odd ;
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sum of Array</title>
+</head>
+<body>
+
+    <h2>Sum of All Numbers in an Array</h2>
+
+    <p id="output"></p>
+
+    <script>
+        var nums = [10, 20, 30, 40];
+
+        function calculateSum(arr) {
+            var total = 0;
+            for (var i = 0; i < arr.length; i++) {
+                total = total + arr[i];
+            }
+            return total;
+        }
+
+        var sum = calculateSum(nums);
+
+        document.getElementById("output").
+        textContent =
+            "Sum = " + sum;
+    </script>
+
+</body>
+</html>

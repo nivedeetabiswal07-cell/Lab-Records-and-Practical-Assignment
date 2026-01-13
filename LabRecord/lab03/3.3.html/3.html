@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Functions</title>
+</head>
+<body>
+
+<h2>User Defined Functions</h2>
+<p id="out"></p>
+
+<script>
+    var x = 5;
+    let y = 10;
+    const z = 20;
+
+    function total(a, b, c) {
+        return a + b + c;
+    }
+
+    document.getElementById("out").innerHTML =
+        "Sum = " + total(x, y, z);
+</script>
+
+</body>
+</html>

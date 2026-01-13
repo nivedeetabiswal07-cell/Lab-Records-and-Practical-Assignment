@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Validation</title>
+</head>
+<body>
+
+<h2>Simple Form Validation</h2>
+
+<form onsubmit="return validateForm()">
+    <input type="text" id="name" placeholder="Enter your name" oninput="liveCheck()">
+    <p id="msg"></p>
+    <button type="submit">Submit</button>
+</form>
+
+<script>
+    function liveCheck() {
+        let n = document.getElementById("name").value;
+        document.getElementById("msg").innerText =
+            n.length < 3 ? "Name too short" : "";
+    }
+
+    function validateForm() {
+        let n = document.getElementById("name").value;
+        if (n === "") {
+            alert("Name cannot be empty!");
+            return false;
+        }
+        alert("Form submitted successfully!");
+        return true;
+    }
+</script>
+
+</body>
+</html>

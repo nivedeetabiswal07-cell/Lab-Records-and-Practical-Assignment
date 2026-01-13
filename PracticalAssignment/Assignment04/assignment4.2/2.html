@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Multiline String</title>
+    <!-- Internal CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: rgb(212, 190, 232);
+            padding: 30px;
+        }
+
+        .box {
+            background: white;
+            width: 380px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            font-size: 22px;
+            color: black;
+            margin-bottom: 12px;
+        }
+
+        #msg {
+            font-size: 18px;
+            color: black;
+            line-height: 1.6;
+            white-space: pre-line; /* IMPORTANT for multiline text */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h2>A template message from Nivedeeta.</h2>
+        <p id="msg"></p>
+    </div>
+
+    <script>
+        var name = "Nivedeeta Biswal here !";
+
+        // Multiline string using template literals
+        var message = 
+        "Hello " + name + ",\n" +
+        " what's up going in life ?\n" +
+        "Lets forget everything and live in present. \n";
+
+        document.getElementById("msg").textContent = message;
+    </script>
+
+</body>
+</html>

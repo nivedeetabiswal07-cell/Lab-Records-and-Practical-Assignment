@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inline, Internal, and External CSS Example</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Internal CSS -->
+  <style>
+    body {
+      font-family: Aptos, sans-serif;
+      background-color:aqua;
+      text-align: center;
+    }
+
+    h1 {
+      color: yellowgreen;
+    }
+
+    .internal-box {
+      background-color:black;
+      padding: 15px;
+      border: 2px solid green;
+      border-radius: 10px;
+      width: 300px;
+      margin: 20px auto;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>CSS Example: Inline, Internal & External</h1>
+
+  <!-- Inline CSS -->
+  <div class="internal-box" style="color:black; background-color:blanchedalmond;">
+    This box uses <strong>inline</strong> (text color), 
+    <strong>internal</strong> (padding, border), 
+    and <strong>external</strong> (font style) CSS together.
+  </div>
+
+  <p>This paragraph styling is from external CSS.</p>
+
+</body>
+</html>

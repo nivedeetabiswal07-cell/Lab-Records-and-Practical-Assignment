@@ -1,0 +1,71 @@
+/* ===== Global Styles ===== */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #e476f0;
+  color: #454047;
+}
+
+/* ===== Header ===== */
+.header {
+  background-color: #f735d7;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.highlight {
+  color: yellow;
+  font-weight: bold;
+}
+
+/* ===== Navigation ===== */
+.nav {
+  background-color: #2565f1;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.nav span {
+  display: inline-block;
+  margin: 0 15px;
+  cursor: pointer;
+}
+
+.nav span:hover {
+  text-decoration: underline;
+}
+
+/* ===== Content Area ===== */
+.content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 20px;
+  gap: 20px;
+}
+
+.left-box, .right-box {
+  background-color: white;
+  border: 2px solid #44e9f1;
+  border-radius: 10px;
+  padding: 20px;
+  width: 300px;
+  box-shadow: 0 2px 5px rgba(227, 239, 177, 0.2);
+}
+
+.emphasis {
+  color: rgb(246, 127, 23);
+  font-style: italic;
+}
+
+/* ===== Footer ===== */
+.footer {
+  background-color: #97f12a;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+  font-size: 0.9rem;
+}
